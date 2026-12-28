@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sota000-1.github.io/sitemap.xml
